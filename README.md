@@ -2,11 +2,17 @@
 
 ![ZEUS Horn](docs/assets/zeus-horn-logo.svg)
 
-**ZEUS** este un proiect hardware/software dezvoltat de Stochian IT Service, construit în jurul unei unități ESP32 cu două canale independente și două traductoare piezo.
+**ZEUS** este un produs hardware/software dezvoltat de Stochian IT Service, construit în jurul unei unități ESP32 cu două canale independente și două traductoare piezo.
 
-> **Stadiul publicării:** repository-ul conține momentan documentație și materiale de prezentare selectate. Codul firmware este în audit și nu este încă publicat. Integrarea cloud/NetManager și implementarea API rămân proprietare și nu fac parte din acest repository.
+> **Stadiul publicării:** repository-ul conține documentație și materiale publice selectate. Firmware-ul este în audit și nu este încă publicat. Codul cloud, API-ul și integrarea NetManager rămân proprietare și sunt excluse intenționat.
 
-Pentru moment folosim o prezentare tipografică și capturi de interfață verificate. Randarea conceptuală și fotografiile echipamentului vor fi adăugate separat, cu marcarea clară a imaginilor ilustrative.
+## Demo funcțional
+
+**[Deschide demo-ul ZEUS](https://gate.kz.ro/zeus_demo.php)**
+
+Demo-ul prezintă o unitate ZEUS fizică, aflată în funcționare, nu doar o simulare de interfață. Valorile live sunt raportate de echipamentul demonstrativ atunci când acesta este conectat; interfața poate trece la date demonstrative dacă unitatea nu este disponibilă.
+
+Pentru protecția proprietarului și a infrastructurii, nu publicăm capturi cu date de contact, coordonate exacte, IP-uri, Gate ID sau tokenuri. Serviciile de monitorizare la distanță rămân operate separat de producător.
 
 ## Componentele produsului
 
@@ -14,7 +20,7 @@ Pentru moment folosim o prezentare tipografică și capturi de interfață verif
 - **Două canale de emisie** — comandă independentă pentru două traductoare piezo.
 - **Interfață web locală** — configurare, operare, monitorizare și diagnostic în rețeaua locală.
 - **Zeus Control** — aplicație Android pentru monitorizarea și comenzile utilizatorului.
-- **Monitorizare la distanță** — funcție opțională oferită prin infrastructura privată a producătorului; implementarea serverului nu este publicată aici.
+- **Monitorizare la distanță** — funcție opțională, furnizată prin infrastructura privată a producătorului.
 
 ## Funcții documentate
 
@@ -28,6 +34,7 @@ Pentru moment folosim o prezentare tipografică și capturi de interfață verif
 ## Documentație
 
 - [Prezentare produs](docs/PRODUCT_OVERVIEW.md)
+- [Demo-ul real](docs/DEMO.md)
 - [Specificații documentate](docs/SPECIFICATIONS.md)
 - [Arhitectură publică](docs/ARCHITECTURE.md)
 - [Instalare și siguranță](docs/SAFETY.md)
@@ -41,11 +48,11 @@ Pentru a proteja infrastructura și clienții, nu publicăm:
 - codul hărții flotei și identificatorii dispozitivelor;
 - endpoint-uri private, URL-uri interne, IP-uri, tokenuri sau configurații de producție;
 - aplicația Android în forma actuală, până la separarea de serviciile cloud private;
-- fișiere firmware binare sau chei de semnare.
+- fișiere firmware binare, chei de semnare sau scheme complete de fabricație.
 
 ## Versiuni și surse
 
-Manualul primit descrie firmware-ul v1.8.1 și aplicația Android 2.0. Sursele ESPHome furnizate pentru audit includ și configurația v1.8.7. Documentația va fi aliniată la versiunea care trece verificările tehnice și de securitate.
+Manualul primit descrie firmware-ul v1.8.1 și aplicația Android 2.0. Sursele ESPHome furnizate pentru audit includ și configurația v1.8.7. Documentația tehnică va fi aliniată la versiunea care trece verificările de securitate și testele pe hardware.
 
 ## Licență
 
