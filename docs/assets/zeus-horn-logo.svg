@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="130" viewBox="0 0 800 130" role="img" aria-labelledby="title desc">
+  <title id="title">ZEUS HORN</title>
+  <desc id="desc">Logo ZEUS HORN cu simbol fulger cyan.</desc>
+  <rect width="800" height="130" rx="14" fill="#03080d"/>
+  <circle cx="66" cy="65" r="44" fill="none" stroke="#00d9ee" stroke-width="4"/>
+  <path d="M75 18 42 70h23l-8 43 40-59H73z" fill="#00d9ee"/>
+  <text x="135" y="79" fill="#00d9ee" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="9">ZEUS</text>
+  <text x="500" y="77" fill="#e7f7ff" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="600" letter-spacing="5">HORN</text>
+  <path d="M138 93H738" stroke="#16465a" stroke-width="2"/>
+  <text x="140" y="116" fill="#6c99a9" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4">DUAL CHANNEL ULTRASONIC DRIVER</text>
+</svg>
