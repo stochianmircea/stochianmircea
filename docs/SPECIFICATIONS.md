@@ -1,15 +1,16 @@
 # ZEUS — Specificații documentate
 
-Sursă: „ZEUS — Manual de instalare și utilizare”, Stochian IT Service, ediția iulie 2026, în special paginile 3–6 și 17–18. Valorile de mai jos sunt prezentate ca specificații declarate în manual, nu ca rezultate de laborator verificate independent.
+Sursă principală: „ZEUS — Manual de instalare și utilizare”, Stochian IT Service, ediția iulie 2026. Configurația firmware v1.8.7 a fost furnizată separat și se află în audit. Valorile de mai jos sunt specificații declarate în materialele furnizate, nu rezultate de laborator validate independent.
 
 | Parametru | Valoare documentată |
 |---|---|
-| Unitate de comandă | ESP32, revizia plăcii r3.1 |
-| Firmware | Zeus Horn Driver v1.8.1 |
+| Unitate de comandă | ESP32, placă revizia r3.1 |
+| Firmware din manual | Zeus Horn Driver v1.8.1 |
+| Firmware cel mai nou furnizat pentru audit | v1.8.7 |
 | Canale | 2 independente (CH1 și CH2) |
-| Ieșiri | GPIO26 / GPIO25 |
-| Etaj de putere | MOSFET AOD4184, câte unul pe canal |
-| Domeniu de frecvență | 100 Hz – 30.000 Hz |
+| Ieșiri de control | GPIO26 / GPIO25 |
+| Etaj de putere descris | MOSFET AOD4184, unul pe canal |
+| Domeniu de frecvență documentat | 100 Hz – 30.000 Hz |
 | Putere globală | 5% – 100% |
 | Volum pe canal | 0% – 100% |
 | Offset frecvență/canal | −5000 Hz … +5000 Hz |
@@ -19,18 +20,18 @@ Sursă: „ZEUS — Manual de instalare și utilizare”, Stochian IT Service, e
 | Monitorizare VCC | Intrare analogică GPIO34 |
 | Alimentare | 12 V DC |
 | Rețea | Wi-Fi 2,4 GHz |
-| Sincronizare | SNTP |
+| Sincronizare timp | SNTP |
 | Actualizare | OTA prin interfața web locală |
 
-## Profile biologice documentate
+## Profile și limitări
 
-Manualul enumeră 14 profile: Șoareci, Rozătoare, Șobolani, Cârtiță, Câine, Pisică, Vulpe, Păsări, Șerpi, Gândaci, Păianjeni, Raton, Lilieci și Terapie. Benzile și frecvențele implicite se găsesc în tabelul din capitolul 9.1, pagina 17 din manual.
+Manualul enumeră profile pentru Șoareci, Rozătoare, Șobolani, Cârtiță, Câine, Pisică, Vulpe, Păsări, Șerpi, Gândaci, Păianjeni, Raton, Lilieci și Terapie.
 
-Unele profile sunt în domeniul audibil. Manualul avertizează explicit asupra expunerii persoanelor și animalelor de companie și precizează că sistemul este o măsură de descurajare, nu un mijloc de eliminare. Consultați instrucțiunile de siguranță înainte de utilizare.
+Unele profile sunt în domeniul audibil. Manualul avertizează asupra expunerii persoanelor și animalelor de companie și precizează că sistemul este o măsură de descurajare, nu un mijloc de eliminare.
 
-## Limitări ale documentației publice
+## Note de verificare
 
-- Nu sunt incluse aici scheme electrice complete, valori de calibrare sau fișiere firmware.
-- Specificațiile hardware trebuie confruntate cu revizia fizică a plăcii.
-- Eficacitatea asupra speciilor nu este validată prin acest README.
+- Valorile trebuie confruntate cu revizia fizică a plăcii și cu versiunea firmware instalată.
+- Nu publicăm scheme electrice complete, layout PCB sau detalii de fabricație în această etapă.
+- Eficacitatea asupra speciilor nu este validată prin acest document.
 - Respectați legislația și cerințele locale privind zgomotul și protecția animalelor.
