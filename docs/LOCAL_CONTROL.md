@@ -24,6 +24,10 @@ După configurarea Wi-Fi, conectați telefonul și unitatea în aceeași rețea 
 
 Conform configurației firmware, interfața locală expune comenzile și stările definite în firmware: controlul emisiei, reglaje, grafice, senzori, diagnostic și operațiuni locale de service.
 
+## Integrare Home Assistant
+
+ZEUS poate fi integrat și în Home Assistant prin API-ul nativ ESPHome sau prin MQTT Discovery, în funcție de configurația instalată. Integrarea Home Assistant poate furniza și o sursă alternativă de timp pentru programare când SNTP nu este disponibil. Vezi [Ghidul Home Assistant](HOME_ASSISTANT.md). Nu expuneți Gate Token ca entitate HA/MQTT; această entitate este în curs de audit de securitate.
+
 ## Ce poate necesita servicii externe
 
 - Monitorizarea din afara rețelei locale și funcțiile aplicației Android conectate la cloud.
