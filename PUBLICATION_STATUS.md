@@ -10,13 +10,14 @@ Ultima actualizare: 2026-12-17
 - [x] Reguli de securitate și excluderea infrastructurii private.
 - [x] Link documentat către demo-ul fizic funcțional.
 - [x] Documentat controlul local din browser, fără APK și fără internet.
+- [x] Documentată integrarea Home Assistant prin ESPHome API/MQTT și fallback de timp.
 - [x] Separată funcționarea locală de serviciile cloud opționale.
 - [x] Adăugate instrucțiuni și avertismente pentru accesul local și provisionarea Wi-Fi.
 
 ## Etapa curentă — documentație și prezentare
 
 - [ ] Fotografii reale ale interiorului, PCB-ului și traductoarelor, după verificare.
-- [ ] Captură neutră a demo-ului, fără date de proprietar, IP-uri, coordonate sau tokenuri.
+- [ ] Capturi curate ale interfeței web ESP32 și ale dashboard-ului Home Assistant, fără date private.
 - [ ] Revizie finală a manualului public și redactarea datelor private.
 
 ## În audit — nu publicați încă
