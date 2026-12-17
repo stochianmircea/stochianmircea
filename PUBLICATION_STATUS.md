@@ -9,6 +9,9 @@ Ultima actualizare: 2026-12-17
 - [x] Arhitectură publică fără detalii de implementare cloud.
 - [x] Reguli de securitate și excluderea infrastructurii private.
 - [x] Link documentat către demo-ul fizic funcțional.
+- [x] Documentat controlul local din browser, fără APK și fără internet.
+- [x] Separată funcționarea locală de serviciile cloud opționale.
+- [x] Adăugate instrucțiuni și avertismente pentru accesul local și provisionarea Wi-Fi.
 
 ## Etapa curentă — documentație și prezentare
 
