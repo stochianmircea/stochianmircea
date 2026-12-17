@@ -9,11 +9,19 @@ ZEUS este un sistem fizic de descurajare acustică, cu două canale independente
 - Două traductoare piezo/horn.
 - Senzor de temperatură pentru supravegherea etajului de putere.
 - Măsurarea tensiunii de alimentare.
-- Interfață locală de configurare și diagnostic.
+- Interfață web locală găzduită de ESP32.
+
+## Control local independent de internet
+
+Interfața web este livrată direct de firmware-ul ESP32. Pentru utilizarea locală, utilizatorul deschide adresa IP locală a unității într-un browser de pe telefon, tabletă sau calculator conectat la aceeași rețea Wi-Fi. Nu este necesară aplicația Android, conectarea la cloud sau o conexiune la internet pentru controlul local.
+
+Interfața locală include panouri de control, grafice, starea senzorilor, reglaje și instrumente de diagnostic. Pentru prima configurare, firmware-ul include un punct de acces de provisionare și captive portal, folosite pentru conectarea dispozitivului la Wi-Fi-ul locației.
+
+**Notă:** controlul local nu depinde de internet, dar funcțiile care au nevoie de ora exactă (de exemplu programările orare) au nevoie de un ceas valid. Într-o instalare fără internet, trebuie asigurată o sursă de timp locală sau verificată funcționarea programării în condițiile respective.
 
 ## Utilizare și operare
 
-Sistemul permite selectarea profilurilor documentate, reglarea parametrilor de emisie și programarea intervalelor de funcționare. Interfața locală oferă acces la reglaje și diagnostic. Funcțiile de monitorizare la distanță sunt opționale și sunt livrate prin infrastructura separată a producătorului.
+Sistemul permite selectarea profilurilor documentate, reglarea parametrilor de emisie și programarea intervalelor de funcționare. Funcțiile de monitorizare la distanță sunt opționale și sunt livrate prin infrastructura separată a producătorului.
 
 ## Demonstrație live
 
