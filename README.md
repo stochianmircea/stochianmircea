@@ -1,64 +1,60 @@
-# ZEUS — Dual-Channel Ultrasonic Deterrence System
+# ZEUS — Sistem de descurajare ultrasonică, dual-canal
 
-[Română](#română) · [English](#english)
+![ZEUS Horn](docs/assets/zeus-horn-logo.png)
 
-## Română
+**ZEUS** este un proiect hardware/software dezvoltat de Stochian IT Service, construit în jurul unei unități ESP32 cu două canale independente și două traductoare piezo.
 
-**ZEUS** este un sistem modular de descurajare acustică, proiectat în jurul unei unități ESP32 cu două canale independente. Proiectul include firmware-ul Zeus Horn Driver, aplicația Android Zeus Control, un portal cloud pentru monitorizare și comandă, harta centralizată a flotei și un panou demonstrativ public.
+> **Stadiul publicării:** repository-ul conține momentan documentație și materiale de prezentare selectate. Codul firmware este în audit și nu este încă publicat. Integrarea cloud/NetManager și implementarea API rămân proprietare și nu fac parte din acest repository.
 
-> Documentația publicată descrie configurația indicată în manualul clientului, ediția iulie 2026. Nu reprezintă o certificare de eficacitate biologică sau o certificare de conformitate.
+![Randare conceptuală ZEUS](docs/assets/zeus-product-concept.jpg)
 
-### Componente
+*Randare AI conceptuală pentru prezentare; nu reprezintă fotografia echipamentului livrat și nici dispunerea reală a componentelor interne.*
 
-- **Zeus Horn Driver** — unitate ESP32, firmware documentat v1.8.1.
-- **Zeus Control** — aplicație Android, versiunea documentată 2.0.
-- **Portal cloud** — `gate.kz.ro`, beacon-uri de stare și relay de comenzi.
-- **Zeus Fleet** — hartă centralizată cu starea unităților.
-- **Public Demo** — interfață publică de prezentare a unei unități demo.
+## Componentele produsului
 
-### Funcții documentate
+- **Zeus Horn Driver** — unitate de control ESP32.
+- **Două canale de emisie** — comandă independentă pentru două traductoare piezo.
+- **Interfață web locală** — configurare, operare, monitorizare și diagnostic în rețeaua locală.
+- **Zeus Control** — aplicație Android pentru monitorizarea și comenzile utilizatorului.
+- **Monitorizare la distanță** — funcție opțională oferită prin infrastructura privată a producătorului; implementarea serverului nu este publicată aici.
 
-- Două canale de emisie independente (CH1/CH2).
-- Profiluri de țintă și baleiere de frecvență cu jitter configurabil.
-- Moduri dual-canal: contrafază, defazaj 90° și benzi separate.
-- Program orar, Quiet Hours și Auto Scan Profil.
-- Monitorizare temperatură și tensiune, diagnostic și OTA.
-- Monitorizare la distanță prin beacon și aplicația Android.
+## Funcții documentate
 
-### Hardware documentat
+- Două canale independente (CH1/CH2).
+- Moduri dual-canal și reglaj de frecvență.
+- Profile și variație configurabilă a frecvenței.
+- Program orar și Quiet Hours.
+- Monitorizare temperatură și tensiune.
+- Diagnostic local și actualizare firmware OTA.
 
-- ESP32, placă revizia r3.1.
-- Ieșiri de putere GPIO26 / GPIO25.
-- Etaje MOSFET AOD4184 (unul per canal).
-- DS18B20 pe GPIO32; monitorizare VCC pe GPIO34.
-- Alimentare 12 V DC; Wi-Fi 2,4 GHz.
+## Documentație
 
-Consultați [specificațiile](docs/SPECIFICATIONS.md), [arhitectura](docs/ARCHITECTURE.md) și [siguranța/publicarea](SECURITY.md).
+- [Prezentare produs](docs/PRODUCT_OVERVIEW.md)
+- [Specificații documentate](docs/SPECIFICATIONS.md)
+- [Arhitectură publică](docs/ARCHITECTURE.md)
+- [Instalare și siguranță](docs/SAFETY.md)
+- [Politica de securitate/publicare](SECURITY.md)
+- [Starea publicării și licențierea](PUBLICATION_STATUS.md)
 
-### Componente care urmează să fie adăugate
+## Ce nu este inclus în acest repository
 
-Acest repository începe ca pagină publică de proiect și documentație. Codul sursă real pentru firmware, portal/API, aplicația Android și instrumentele de build va fi adăugat după revizuirea surselor și eliminarea secretelor, datelor de acces și a configurațiilor private. Nu sunt incluse încă binare de firmware sau APK.
+Pentru a proteja infrastructura și clienții, nu publicăm:
+- API-ul cloud, codul serverului și integrarea NetManager;
+- codul hărții flotei și identificatorii dispozitivelor;
+- endpoint-uri private, URL-uri interne, IP-uri, tokenuri sau configurații de producție;
+- aplicația Android în forma actuală, până la separarea de serviciile cloud private;
+- fișiere firmware binare sau chei de semnare.
 
-### Demo și portal
+## Versiuni și surse
 
-- Portal: https://gate.kz.ro/
-- Demo public: https://gate.kz.ro/zeus_demo.php
+Manualul primit descrie firmware-ul v1.8.1 și aplicația Android 2.0. Sursele ESPHome furnizate pentru audit includ și configurația v1.8.7. Documentația va fi aliniată la versiunea care trece verificările tehnice și de securitate.
 
-Accesul la funcțiile private și la dispozitive necesită credențiale individuale. Nu publicați Gate Token, chei API sau identificatori de instalare.
+## Licență
 
-### Manual
+Licența software este în curs de stabilire după auditul surselor, al dependențelor și al drepturilor asupra componentelor. **Până la publicarea unui fișier LICENSE, nu presupuneți că repository-ul acordă dreptul de reutilizare, modificare sau comercializare.**
 
-Manualul complet pentru client/instalator este în curs de pregătire pentru publicare într-o versiune publică, cu eventuale date sensibile eliminate.
+## Autor și contribuții
 
-## English
+Proiect și produs: **Stochian IT Service**. Pregătirea documentației a beneficiat de asistență AI prin ChatGPT; această mențiune nu implică proprietate comună, certificare sau susținere comercială din partea OpenAI.
 
-**ZEUS** is a modular dual-channel acoustic deterrence system built around an ESP32 controller. The documented system includes the Zeus Horn Driver firmware, Zeus Control Android application, a cloud portal, fleet map and a public demonstration dashboard.
-
-The current public repository contains project documentation only. Firmware, backend/API, Android source and build assets will be added after source review and secret removal.
-
-See [Specifications](docs/SPECIFICATIONS.md), [Architecture](docs/ARCHITECTURE.md) and [Security](SECURITY.md).
-
-- Portal: https://gate.kz.ro/
-- Public demo: https://gate.kz.ro/zeus_demo.php
-
-**Important:** Do not publish device tokens, credentials, private API endpoints, signing keys or customer location data.
+Pentru reguli de publicare și raportarea problemelor, consultați [SECURITY.md](SECURITY.md).
