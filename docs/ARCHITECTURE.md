@@ -8,7 +8,8 @@ Această pagină descrie numai componentele care pot fi prezentate public. Imple
 2. **Interfața web locală** permite configurarea și service-ul în rețeaua locală, inclusiv monitorizare, diagnostic și actualizare firmware.
 3. **Traductoarele piezo** sunt conectate pe două canale separate.
 4. **Zeus Control (Android)** oferă interfața mobilă pentru utilizator. Implementarea actuală este legată de serviciile cloud private și nu este inclusă în această publicare.
-5. **Serviciile opționale de monitorizare la distanță** sunt operate separat de producător. Protocoalele, API-ul, stocarea și mecanismele de autentificare nu sunt descrise sau publicate aici.
+5. **Serviciile opționale de monitorizare la distanță** sunt operate separat de producător. Protocoalele, API-ul, stocarea, mecanismele de autentificare și administrarea flotei nu sunt publicate.
+6. **Demo public** — prezintă funcționarea unei unități demonstrative fizice și poate afișa telemetria raportată de aceasta.
 
 ## Separarea proiectului public de infrastructura privată
 
@@ -23,7 +24,8 @@ Repository-ul public poate conține documentația hardware la nivel aprobat, exe
 | Componentă | Stare publicare |
 |---|---|
 | Documentație de produs | Publicată în formă selectată |
-| Logo și materiale de prezentare | În curs de publicare |
+| Logo vectorial ZEUS | Publicat |
+| Demo fizic | Funcțional și disponibil public |
 | Firmware ESP32 | În audit; nu este încă public |
 | Aplicație Android | Exclusă temporar; necesită separare de backend-ul privat |
 | Cloud/API/NetManager | Proprietar; exclus din repository |
