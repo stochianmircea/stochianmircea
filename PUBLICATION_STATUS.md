@@ -2,13 +2,18 @@
 
 Ultima actualizare: 2026-12-17
 
+## Publicat
+
+- [x] Pagina de proiect bilingvă și logo vectorial ZEUS.
+- [x] Specificații extrase din manual și sursele furnizate.
+- [x] Arhitectură publică fără detalii de implementare cloud.
+- [x] Reguli de securitate și excluderea infrastructurii private.
+- [x] Link documentat către demo-ul fizic funcțional.
+
 ## Etapa curentă — documentație și prezentare
 
-- [x] Pagina de proiect bilingvă.
-- [x] Specificații extrase din manual și sursele furnizate.
-- [x] Arhitectură publică la nivel de produs.
-- [x] Reguli de securitate și excluderea infrastructurii private.
-- [ ] Fotografii reale ale interiorului, PCB-ului și traductoarelor.
+- [ ] Fotografii reale ale interiorului, PCB-ului și traductoarelor, după verificare.
+- [ ] Captură neutră a demo-ului, fără date de proprietar, IP-uri, coordonate sau tokenuri.
 - [ ] Revizie finală a manualului public și redactarea datelor private.
 
 ## În audit — nu publicați încă
