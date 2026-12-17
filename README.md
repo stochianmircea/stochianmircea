@@ -6,6 +6,12 @@
 
 > **Stadiul publicării:** repository-ul conține documentație și materiale publice selectate. Firmware-ul este în audit și nu este încă publicat. Codul cloud, API-ul și integrarea NetManager rămân proprietare și sunt excluse intenționat.
 
+## Control local, direct din ESP32
+
+Un avantaj important al ZEUS este că interfața web de control este găzduită chiar de ESP32. Utilizatorul se poate conecta de pe telefon, tabletă sau calculator folosind un browser obișnuit, fără să instaleze aplicația Android și fără să aibă acces la internet, atât timp cât dispozitivul și terminalul utilizatorului sunt conectate la aceeași rețea locală.
+
+Interfața locală oferă control, grafice și monitorizare, reglaje și diagnostic. Dacă rețeaua Wi-Fi configurată nu este disponibilă, firmware-ul include un mod de provisionare prin punct de acces și captive portal, pentru configurarea rețelei la instalare. Vezi [Ghidul de control local](docs/LOCAL_CONTROL.md).
+
 ## Demo funcțional
 
 **[Deschide demo-ul ZEUS](https://gate.kz.ro/zeus_demo.php)**
@@ -18,8 +24,8 @@ Pentru protecția proprietarului și a infrastructurii, nu publicăm capturi cu 
 
 - **Zeus Horn Driver** — unitate de control ESP32.
 - **Două canale de emisie** — comandă independentă pentru două traductoare piezo.
-- **Interfață web locală** — configurare, operare, monitorizare și diagnostic în rețeaua locală.
-- **Zeus Control** — aplicație Android pentru monitorizarea și comenzile utilizatorului.
+- **Interfață web locală** — servită direct de ESP32, accesibilă din browser.
+- **Zeus Control** — aplicație Android opțională pentru monitorizare și comenzi prin serviciile producătorului.
 - **Monitorizare la distanță** — funcție opțională, furnizată prin infrastructura privată a producătorului.
 
 ## Funcții documentate
@@ -29,17 +35,18 @@ Pentru protecția proprietarului și a infrastructurii, nu publicăm capturi cu 
 - Profile și variație configurabilă a frecvenței.
 - Program orar și Quiet Hours.
 - Monitorizare temperatură și tensiune.
-- Diagnostic local și actualizare firmware OTA.
+- Grafice, diagnostic local și actualizare firmware OTA.
 
 ## Documentație
 
 - [Prezentare produs](docs/PRODUCT_OVERVIEW.md)
+- [Control local fără internet](docs/LOCAL_CONTROL.md)
 - [Demo-ul real](docs/DEMO.md)
 - [Specificații documentate](docs/SPECIFICATIONS.md)
 - [Arhitectură publică](docs/ARCHITECTURE.md)
 - [Instalare și siguranță](docs/SAFETY.md)
 - [Politica de securitate/publicare](SECURITY.md)
-- [Starea publicării și licențierea](PUBLICATION_STATUS.md)
+- [Starea publicării și licențierii](PUBLICATION_STATUS.md)
 
 ## Ce nu este inclus în acest repository
 
