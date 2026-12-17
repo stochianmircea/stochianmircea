@@ -7,10 +7,11 @@ Această pagină descrie numai componentele care pot fi prezentate public. Imple
 1. **Unitatea ZEUS (ESP32)** rulează firmware-ul Zeus Horn Driver și gestionează canalele de emisie, senzorii, protecțiile și conectivitatea Wi-Fi.
 2. **Interfața web locală ESP32** este servită de controler pe rețeaua locală. Se accesează prin browser și nu necesită APK sau conexiune la internet pentru controlul local.
 3. **Provisioning Wi-Fi** — dacă rețeaua configurată nu este disponibilă, firmware-ul poate porni un punct de acces și captive portal pentru configurarea rețelei.
-4. **Traductoarele piezo** sunt conectate pe două canale separate.
-5. **Zeus Control (Android)** oferă o cale suplimentară de acces pentru utilizator. Aplicația nu este obligatorie pentru operarea locală de bază.
-6. **Serviciile opționale de monitorizare la distanță** sunt operate separat de producător. Protocoalele, API-ul, stocarea, mecanismele de autentificare și administrarea flotei nu sunt publicate.
-7. **Demo public** — prezintă funcționarea unei unități demonstrative fizice și poate afișa telemetria raportată de aceasta.
+4. **Home Assistant** se poate conecta prin API-ul nativ ESPHome sau MQTT, pentru senzori, comenzi și automatizări locale. Firmware-ul declară și o sursă de timp Home Assistant de rezervă.
+5. **Traductoarele piezo** sunt conectate pe două canale separate.
+6. **Zeus Control (Android)** oferă o cale suplimentară de acces pentru utilizator. Aplicația nu este obligatorie pentru operarea locală de bază.
+7. **Serviciile opționale de monitorizare la distanță** sunt operate separat de producător. Protocoalele, API-ul, stocarea, mecanismele de autentificare și administrarea flotei nu sunt publicate.
+8. **Demo public** — prezintă funcționarea unei unități demonstrative fizice și poate afișa telemetria raportată de aceasta.
 
 ## Utilizare locală
 
@@ -34,6 +35,7 @@ Repository-ul public poate conține documentația hardware la nivel aprobat, exe
 | Logo vectorial ZEUS | Publicat |
 | Demo fizic | Funcțional și disponibil public |
 | Firmware ESP32 | În audit; nu este încă public |
+| Integrare Home Assistant | Declarată în firmware; documentată, urmează capturi de validare |
 | Aplicație Android | Opțională; exclusă temporar până la separarea de backend-ul privat |
 | Cloud/API/NetManager | Proprietar; exclus din repository |
 | Scheme PCB și detalii de fabricație | Necesită decizie separată de publicare |
