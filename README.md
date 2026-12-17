@@ -1,14 +1,12 @@
 # ZEUS — Sistem de descurajare ultrasonică, dual-canal
 
-![ZEUS Horn](docs/assets/zeus-horn-logo.png)
+![ZEUS Horn](docs/assets/zeus-horn-logo.svg)
 
 **ZEUS** este un proiect hardware/software dezvoltat de Stochian IT Service, construit în jurul unei unități ESP32 cu două canale independente și două traductoare piezo.
 
 > **Stadiul publicării:** repository-ul conține momentan documentație și materiale de prezentare selectate. Codul firmware este în audit și nu este încă publicat. Integrarea cloud/NetManager și implementarea API rămân proprietare și nu fac parte din acest repository.
 
-![Randare conceptuală ZEUS](docs/assets/zeus-product-concept.jpg)
-
-*Randare AI conceptuală pentru prezentare; nu reprezintă fotografia echipamentului livrat și nici dispunerea reală a componentelor interne.*
+Pentru moment folosim o prezentare tipografică și capturi de interfață verificate. Randarea conceptuală și fotografiile echipamentului vor fi adăugate separat, cu marcarea clară a imaginilor ilustrative.
 
 ## Componentele produsului
 
