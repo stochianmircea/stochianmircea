@@ -1,0 +1,25 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+config.local.*
+
+# Build outputs / binaries (add deliberately after review)
+*.bin
+*.elf
+*.apk
+*.aab
+*.zip
+*.7z
+*.rar
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
