@@ -41,6 +41,7 @@ Pentru protecția proprietarului și a infrastructurii, nu publicăm capturi cu 
 
 - [Prezentare produs](docs/PRODUCT_OVERVIEW.md)
 - [Control local fără internet](docs/LOCAL_CONTROL.md)
+- [Integrare Home Assistant](docs/HOME_ASSISTANT.md)
 - [Demo-ul real](docs/DEMO.md)
 - [Specificații documentate](docs/SPECIFICATIONS.md)
 - [Arhitectură publică](docs/ARCHITECTURE.md)
